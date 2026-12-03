@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EV0027GPJY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EV0027GPJY');
+</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="FRyeH1yYwFTVhGuIvrpMToSXU4JP2kDmGuJ0F9rnaCE" />
+  <title>VORYNIQ</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-purple-32.png">
+  <link rel="shortcut icon" href="/assets/brand/favicon-purple.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/voryniq-mark-purple-180.png">
+  <meta name="description" content="VORYNIQ builds software, AI and digital platforms for ambitious organizations.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <link rel="canonical" href="https://voryniq.com/">
+  <link rel="alternate" hreflang="nl" href="https://voryniq.com/nl/">
+  <link rel="alternate" hreflang="en" href="https://voryniq.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://voryniq.com/">
+  <meta http-equiv="refresh" content="1;url=/en/">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <style>
+    :root{color-scheme:dark}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0a0a12;color:#f1f1f5;font-family:"Schibsted Grotesk","Segoe UI",system-ui,sans-serif}
+    main{max-width:620px;padding:40px 24px;text-align:center}
+    h1{margin:0 0 16px;font-size:clamp(2.1rem,6vw,4rem);font-weight:500;letter-spacing:.14em}
+    p{margin:0 0 8px;color:#9a9aae;line-height:1.65}
+    a{color:#b7abf8;font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>VORYNIQ</h1>
+    <p>Redirecting to the best language experience for your browser and region.</p>
+    <p><a href="/en/">Continue manually</a></p>
+  </main>
+  <script>
+    (function () {
+      var supported = ["nl", "en"];   // FR/DE are no longer developed; those visitors get English
+      var fallback = "en";
+      function detectLocale() {
+        try {
+          var remembered = localStorage.getItem("voryniqPreferredLocale");
+          if (supported.indexOf(remembered) !== -1) return remembered;
+        } catch (e) {}
+        var languages = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+        for (var i = 0; i < languages.length; i += 1) {
+          var value = String(languages[i] || "").toLowerCase();
+          if (value.indexOf("nl") === 0) return "nl";
+          if (value.indexOf("en") === 0) return "en";
+        }
+        try {
+          var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+          if (/Amsterdam|Brussels|Europe\/Amsterdam/i.test(tz)) return "nl";
+        } catch (e) {}
+        return fallback;
+      }
+      location.replace("/" + detectLocale() + "/");
+    })();
+  </script>
+</body>
+</html>

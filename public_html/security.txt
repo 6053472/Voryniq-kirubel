@@ -1,0 +1,5 @@
+Contact: mailto:admin@voryniq.com
+Expires: 2027-08-23T23:59:59.000Z
+Preferred-Languages: nl, en
+Canonical: https://voryniq.com/.well-known/security.txt
+Policy: https://voryniq.com/
